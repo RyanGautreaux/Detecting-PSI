@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Detecting-PSI: Lexicon-based detection of parasocial, fandom, and shielding cues"
+authors:
+  - family-names: Gautreaux
+    given-names: Ryan J.
+    orcid: "https://orcid.org/0000-0002-2804-4668"
+repository-code: "https://github.com/RyanGautreaux/Detecting-PSI"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-07
+keywords:
+  - parasocial interaction
+  - fandom
+  - celebrity controversy
+  - computational text analysis
