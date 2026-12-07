@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/RyanGautreaux/Detecting-PSI"
 license: MIT
 version: 1.0.0
+doi: 10.5281/zenodo.24950406
 date-released: 2026-12-07
 keywords:
   - parasocial interaction

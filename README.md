@@ -1,5 +1,7 @@
 # Detecting-PSI
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24950406.svg)](https://doi.org/10.5281/zenodo.24950406)
+
 Lexicon-based detection of parasocial, fandom, and shielding cues in social media posts.
 
 This is the coding script for the pilot analysis in:
@@ -40,7 +42,9 @@ The posts analyzed in the chapter are not included here, because platform terms 
 
 ## Citation
 
-See `CITATION.cff` (GitHub's "Cite this repository" button), or cite the chapter above.
+Gautreaux, R. J. (2026). *Detecting-PSI: Lexicon-based detection of parasocial, fandom, and shielding cues* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24950406
+
+GitHub's "Cite this repository" button gives other formats.
 
 ## License
 
